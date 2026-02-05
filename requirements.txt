@@ -1,0 +1,11 @@
+numpy>=1.24.0
+opencv-python>=4.8.0
+open3d>=0.17.0
+pillow>=10.0.0
+tqdm>=4.66.0
+scipy>=1.11.0
+
+# オプション：高速化用
+numba>=0.58.0  # JITコンパイル（5-10倍高速化）
+torch>=2.0.0   # GPU加速（10-50倍高速化、Metal対応）
+
