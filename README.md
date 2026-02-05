@@ -274,23 +274,4 @@ Contributions are welcome! Please:
 
 ## License
 
-[Specify your license here]
-
-## Citation
-
-If you use this code in your research, please cite:
-
-```
-[Add citation information]
-```
-
-## Acknowledgments
-
-This implementation is based on classical computer vision techniques:
-- Voxel carving / Visual hull reconstruction
-- Multi-view stereo principles
-- Weighted color fusion methods
-
-## Contact
-
-[Add contact information or links]
+MIT License. See LICENSE.
